@@ -1,0 +1,19 @@
+[project]
+name = "daily-liturgy-wallpaper"
+version = "0.1.0"
+description = "It creates wallpapers with the gospel of the day"
+authors = [
+    {name = "Antonio Iago",email = "antonio.iagolg@gmail.com"}
+]
+license = "MIT"
+requires-python = ">=3.14"
+dependencies = [
+    "pillow (>=12.3.0,<13.0.0)",
+    "httpx (>=0.28.1,<0.29.0)",
+    "beautifulsoup4 (>=4.15.0,<5.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
